@@ -14,6 +14,29 @@
 <meta property="og:description" content="Carry Your Ambition.">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="style.css">
+<style>
+.hero { position: relative; }
+.hero-cta {
+    position: absolute;
+    left: 6.4%;
+    top: 73%;
+    display: inline-block;
+    padding: 12px 22px;
+    border: 1px solid #b18a4a;
+    background: #17110c;
+    color: #f6d29a;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+.hero-cta:hover { background: #8f6b35; }
+.hero-cta:focus-visible { outline: 3px solid #17110c; outline-offset: 3px; }
+@media (max-width: 600px) {
+    .hero-cta { top: 75%; padding: 8px 12px; font-size: 10px; }
+}
+</style>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -44,6 +67,7 @@
     <!-- HERO -->
     <section class="hero" id="home">
          <img class="hero-image" src="hero-new.jpg" alt="VICTORIS luxury handbag collection">
+         <a class="hero-cta" href="#shop">VIEW COLLECTION <span aria-hidden="true">→</span></a>
     </section>
     <!-- INTRO -->
     <section class="intro">
